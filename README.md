@@ -1,16 +1,11 @@
-*Intuz — Your automation partner, one workflow at a time.*
-
-<p align="center">
-  <picture>
-    <img alt="Banner Image" src="https://github.com/user-attachments/assets/210f97fc-0fce-404a-b647-7dfe1302cd37" />
-  </picture>
-</p>
-
-[Intuz](https://www.intuz.com) helps organizations orchestrate AI, automation, and enterprise systems through scalable workflows. Our repository showcases proven implementations across healthcare, operations, customer support, document processing, sales, and back-office functions, enabling teams to accelerate automation initiatives without starting from scratch.
-
-[N8N Creator](https://n8n.io/creators/intuz/) · [Workflow Automation](https://www.intuz.com/workflow-automation-services/) · [AI Consulting Company](https://www.intuz.com/company/) · [For Custom Workflow Automation](https://www.intuz.com/get-started/)
-
 # Route lead reply follow-up tasks by intent with Gmail, OpenAI, Pipedrive, and Slack
+
+Automate lead reply follow-up by monitoring Gmail, classifying intent with OpenAI, managing activities in Pipedrive, and notifying deal owners via Slack and email.
+
+**Import this workflow:** [n8n.io template](https://n8n.io/workflows/20004-route-lead-reply-follow-up-tasks-by-intent-with-gmail-openai-pipedrive-and-slack/) · [workflow.json](workflow.json)  
+**Built by [Intuz](https://www.intuz.com/n8n-workflow-automation-templates/)**, n8n Creator. Need it customized? [Talk to us](https://www.intuz.com/get-started/).
+
+![Route lead reply follow-up tasks by intent with Gmail, OpenAI, Pipedrive, and Slack workflow in the n8n editor](workflow-canvas.png)
 
 ## Quick overview
 
@@ -61,21 +56,28 @@ It creates corresponding Pipedrive activities or updates deals, adds AI analysis
 
 ## Related n8n templates from Intuz
 
-- [iCloudSyncManager for iOS](https://github.com/Intuz-production/iCloudSyncManager-iOS)
-- [Backbone bits from Intuz](https://github.com/Intuz-production/Backbone-bits-iOS)
-- [ev battery usage behavior](https://github.com/Intuz-production/ev-battery-usage-behavior)
+- [Screen and rank CVs using Gmail, OpenAI, Airtable, and Slack](https://github.com/Intuz-production/AI-CV-Screening-Ranking)
+- [Route multichannel support tickets with OpenAI, HubSpot, Jira, and Slack](https://github.com/Intuz-production/Multichannel-customer-support-automation)
+- [Route and categorize Gmail emails to Slack with Llama 3 via OpenRouter](https://github.com/Intuz-production/Route-and-categorize-Gmail-emails-to-Slack-with-Llama-3-via-OpenRouter)
 
 [See all of Intuz's free n8n templates](https://www.intuz.com/n8n-workflow-automation-templates/)
 
-## Connect with us
+## About Intuz
+
+<p align="center">
+  <img alt="Intuz: your automation partner, one workflow at a time" src="https://github.com/user-attachments/assets/210f97fc-0fce-404a-b647-7dfe1302cd37" />
+</p>
 
 Intuz is a USA-based AI & workflow automation company with 16+ years of experience building custom AI-enabled workflow automations for SMBs and Enterprises, specializing in agentic AI, LLM integrations, and CRM/ERP sync across Healthcare, FinTech, eCommerce, Manufacturing, and Real Estate.
 
-* **Website:** [https://www.intuz.com](https://www.intuz.com)
-* **Email:** [getstarted@intuz.com](mailto:getstarted@intuz.com)
-* **LinkedIn:** https://www.linkedin.com/company/intuz/
-* **Get Started:** https://n8n.partnerlinks.io/intuz
+- [Free n8n workflow templates from Intuz](https://www.intuz.com/n8n-workflow-automation-templates/)
+- [Intuz on n8n.io](https://n8n.io/creators/intuz/)
+- [Workflow automation services](https://www.intuz.com/workflow-automation-services/)
+- [AI consulting company](https://www.intuz.com/ai-transformation-services/)
+- [Try n8n Cloud](https://n8n.partnerlinks.io/intuz)
+- Email: [getstarted@intuz.com](mailto:getstarted@intuz.com)
+- LinkedIn: [linkedin.com/company/intuz](https://www.linkedin.com/company/intuz/)
 
-## For Custom Workflow Automation
+## Need a custom workflow?
 
-[Click here - Get Started](https://www.intuz.com/get-started/)
+[Talk to Intuz about a custom n8n or AI workflow](https://www.intuz.com/get-started/)
